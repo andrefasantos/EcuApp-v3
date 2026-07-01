@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_machines"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Maquinas" />
+        <item
+            android:id="@+id/nav_log"
+            android:icon="@android:drawable/ic_menu_recent_history"
+            android:title="Registro (payloads)" />
+        <item
+            android:id="@+id/nav_command"
+            android:icon="@android:drawable/ic_menu_send"
+            android:title="Comando manual" />
+        <item
+            android:id="@+id/nav_config"
+            android:icon="@android:drawable/ic_menu_preferences"
+            android:title="Configuracao" />
+    </group>
+</menu>
